@@ -1,1 +1,1 @@
-Original foundations, code, and documentation by J. Zerez, heavily modified and built upon by J. Brettle.
+Original foundations, code, and documentation by J. Zerez, heavily modified and built upon by J. Brettle. Project supervised by M. Malley at Olin College of Engineering.
