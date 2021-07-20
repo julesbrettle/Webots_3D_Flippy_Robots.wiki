@@ -1,8 +1,0 @@
-
-___
-## Original recommendations for next steps by J. Zerez
-* **Implement flippy-to-flippy interactions**: In order to do anything interesting, flippys need to be able to interact with each other. This means that they must be able to communicate with their nearest neighbors in some way. This can be accomplished by adding additional `Reciever` and `Emitter` objects to each flippy for the purposes of flippy-to-flippy communication.
-* **Implement obstacle identification**: The flippys need to know if an obstacle they hit is another flippy or just a static part of the environment. 
-* **Develop rules for right-of-way**: In the case that two flippys are moving simultaneously and run into each other, one needs to become stationary until the other passes by. There must be a handshake of some kind between the flippys that determines which one of the two will have the right-of-way.
-* **Improve flippy behavior when starting from a dead stop**: As of 05/03/2021, if the flippy starts moving in a state where both of its spheres are touching the ground, the robot enters a state of rapid pivoting between nodes. This causes the simulation to slow to less than 1% of real time. There needs to be a system implemented that ignores successive touch-sensor inputs if they've occurred too recently to the last recorded input.
-* **Add 2nd Degree of Freedom for the flippys**: Currently the flippys can only actuate in one direction. In other words, they can only move in straight lines. For interesting behavior, and extra degree of freedom should be added so that flippys are able to steer themselves.
