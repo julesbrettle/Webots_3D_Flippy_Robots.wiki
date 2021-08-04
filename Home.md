@@ -28,7 +28,7 @@ TODO
 
 *Section created by J. Brettle (Summer 2021), modified by __*
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1e34dcd9-1e36-4a12-a66d-59817324d55a/Flippy_control_diagram.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1e34dcd9-1e36-4a12-a66d-59817324d55a/Flippy_control_diagram.png)
+![https://github.com/julesbrettle/Webots_3D_Flippy_Robots/blob/main/images/movingModesControlDiagram.png]()
 
 [https://docs.google.com/drawings/d/1jg2MxTJxfkJQajN77TrSdM6I2me4SA7FkS61Uu0N7IM/edit?usp=sharing](https://docs.google.com/drawings/d/1jg2MxTJxfkJQajN77TrSdM6I2me4SA7FkS61Uu0N7IM/edit?usp=sharing)
 
