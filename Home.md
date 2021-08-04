@@ -30,7 +30,7 @@ TODO
 
 ![](https://github.com/julesbrettle/Webots_3D_Flippy_Robots/blob/main/images/movingModesControlDiagram.png)
 
-[https://docs.google.com/drawings/d/1jg2MxTJxfkJQajN77TrSdM6I2me4SA7FkS61Uu0N7IM/edit?usp=sharing](https://docs.google.com/drawings/d/1jg2MxTJxfkJQajN77TrSdM6I2me4SA7FkS61Uu0N7IM/edit?usp=sharing)
+[*https://docs.google.com/drawings/d/1jg2MxTJxfkJQajN77TrSdM6I2me4SA7FkS61Uu0N7IM/edit?usp=sharing*](https://docs.google.com/drawings/d/1jg2MxTJxfkJQajN77TrSdM6I2me4SA7FkS61Uu0N7IM/edit?usp=sharing)
 
 ## How joints are created
 
