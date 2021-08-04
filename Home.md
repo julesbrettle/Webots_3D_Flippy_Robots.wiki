@@ -101,7 +101,7 @@ There's a negative sign because yaw is measured with positive clockwise (positiv
 [flipDelayEq]: http://chart.apis.google.com/chart?cht=tx&chl=y=\left(a_{max}-a_{min}\right)\exp\left(-\frac{x}{b}\right)+a_{min}
 [y]: http://chart.apis.google.com/chart?cht=tx&chl=y
 [amax]: http://chart.apis.google.com/chart?cht=tx&chl=a_{max}
-[amin]: http://chart.apis.google.com/chart?cht=tx&chl=a_{min})
+[amin]: http://chart.apis.google.com/chart?cht=tx&chl=a_{min}
 [x]: http://chart.apis.google.com/chart?cht=tx&chl=x
 [b]: http://chart.apis.google.com/chart?cht=tx&chl=b
 
