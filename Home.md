@@ -1,5 +1,7 @@
 ## Table of Contents
 
+TODO
+
 ## Individual robot crashing and running the simulation with multiple flippies
 
 *Section created by J. Brettle (Summer 2021), modified by __*
@@ -19,6 +21,8 @@ In the 4-touch-sensor flippy model, the flippy uses the separate touch sensors a
 The primary time it might be useful for a flippy to definitively know if it is touching another flippy, is the occasional situation where a flippy's spheres are rotated such that both touch sensors are touching the floor at the same time. In this situation, the flippy believes it should stay in a bridge state forever, and is either left behind or blocks the way for forward progress of flippies behind it. 
 
 ## The 4 touch sensors theory
+
+TODO
 
 ## 3 digit `movingMode` case numbers and control diagram
 
