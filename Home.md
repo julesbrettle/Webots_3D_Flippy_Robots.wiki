@@ -28,7 +28,7 @@ TODO
 
 *Section created by J. Brettle (Summer 2021), modified by __*
 
-![https://github.com/julesbrettle/Webots_3D_Flippy_Robots/blob/main/images/movingModesControlDiagram.png]()
+![](https://github.com/julesbrettle/Webots_3D_Flippy_Robots/blob/main/images/movingModesControlDiagram.png)
 
 [https://docs.google.com/drawings/d/1jg2MxTJxfkJQajN77TrSdM6I2me4SA7FkS61Uu0N7IM/edit?usp=sharing](https://docs.google.com/drawings/d/1jg2MxTJxfkJQajN77TrSdM6I2me4SA7FkS61Uu0N7IM/edit?usp=sharing)
 
