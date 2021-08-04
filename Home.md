@@ -98,17 +98,19 @@ There's a negative sign because yaw is measured with positive clockwise (positiv
 
 *Section created by J. Brettle (Summer 2021), modified by __*
 
+[flipDelayEq]: http://chart.apis.google.com/chart?cht=tx&chl=y=\left(a_{max}-a_{min}\right)\exp\left(-\frac{x}{b}\right)+a_{min}
+
 To create the traffic that causes the flippies to walk over each other, they are set to wait longer between flips (essentially slowing down) when near given points in the Webots world. Between each flip, lambda/auto `calcFlipDelay()` is called to calculate the number of steps to wait between flips for its current position. `calcFlipDelay()` calculates the distance between the flippy robot and the `slowCoords` point and puts that distance, along with constants at the top of the controller code, into the below equation.
 
-$$y\ =\ \left(a_{max}-a_{min}\right)\cdot\exp\left(-\frac{x}{b}\right)+a_{min}$$
+![flipDelayEq]
 
-$y$ is the `flipDelay` calculated (the number of steps waited before starting the next flip)
+![](http://chart.apis.google.com/chart?cht=tx&chl=y) is the `flipDelay` calculated (the number of steps waited before starting the next flip)
 
-$a_{max}$ and $a_{min}$ are the `FLIP_DELAY_MAX` and `FLIP_DELAY_MIN` set at the start of the `flippy_controller.cpp` code.
+![](http://chart.apis.google.com/chart?cht=tx&chl=a_{max}) and ![](http://chart.apis.google.com/chart?cht=tx&chl=a_{min}) are the `FLIP_DELAY_MAX` and `FLIP_DELAY_MIN` set at the start of the `flippy_controller.cpp` code.
 
-$x$ is the radial `dist` to the `slowCoords` point (given at the start of the `flippy_controller.cpp` code), calculated from the robot's GPS sensor output.
+![](http://chart.apis.google.com/chart?cht=tx&chl=x) is the radial `dist` to the `slowCoords` point (given at the start of the `flippy_controller.cpp` code), calculated from the robot's GPS sensor output.
 
-$b$ is the range multiplier that defines how far the effects of the `slowCoords` point are felt.
+![](http://chart.apis.google.com/chart?cht=tx&chl=b) is the range multiplier that defines how far the effects of the `slowCoords` point are felt.
 
 ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0ec87cde-b119-4807-b798-a054ccea06f2/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0ec87cde-b119-4807-b798-a054ccea06f2/Untitled.png)
 
