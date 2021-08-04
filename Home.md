@@ -80,13 +80,18 @@ At the beginning of each flip, the controller gets the robot's current yaw and x
 
 ### Calculations
 
+
+[thetaEq]: http://chart.apis.google.com/chart?cht=tx&chl=\theta=-\arccos{\frac{X}{\sqrt{Z^2 + X^2}}}\frac{Z}{|Z|}
+[normzEq]: http://chart.apis.google.com/chart?cht=tx&chl=\frac{Z}{|Z|}
+
+
 ![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1f9415b8-233d-476e-8d5c-8bb5109d6fd6/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/1f9415b8-233d-476e-8d5c-8bb5109d6fd6/Untitled.png)
 
 `deltaZ` and `deltaX` are the z and x distances between the flippy's current location and the goal location. In this example, the goal point is at (0,0,0).
 
-The first step is to calculate `theta`, effectively the goal yaw. It would seem ideal to use the `atan()` function, but that C++ function only returns angles between -pi/2 and +pi/2. To get the full -pi to +pi range, we use `acos()` which returns values from 0 to pi. To get the 0 to -pi part, we use the sign of `deltaZ`, mathematically $\frac{Z}{|Z|}$. This gives us 
+The first step is to calculate `theta`, effectively the goal yaw. It would seem ideal to use the `atan()` function, but that C++ function only returns angles between -pi/2 and +pi/2. To get the full -pi to +pi range, we use `acos()` which returns values from 0 to pi. To get the 0 to -pi part, we use the sign of `deltaZ`, mathematically ![normxEq]. This gives us 
 
-$\theta = -\arccos{\frac{X}{\sqrt{Z^2 + X^2}}}\frac{Z}{|Z|}$ 
+![thetaEq]
 
 or 
 
