@@ -54,7 +54,7 @@ There are a few interesting edge situations to note:
 
 3. A flippy's "pink sensor" is triggered by another flippy's "pink sensor" because they are on different angled surfaces.
     ![](https://github.com/julesbrettle/Webots_3D_Flippy_Robots/blob/main/images/touchSensorIssue3.png)
-    This is another more geometric and "double grab" senerio. The way to dissassemble this bridge would be for the flippies to grab their respective floors with their green spheres intead, and for one to start walking first. How the flippies in this situation would determine that they should do that is not something currently solved, but perhaps something to explore as a future rule/behavior for flippies that have been in bridge state (`movingMode` 4) for extended periods of time.
+    This is another more geometric problem. The way to disassemble this bridge would be for the flippies to grab their respective floors with their green spheres instead, and for one to start walking first. How the flippies in this situation would determine that they should do that is not something currently solved, but perhaps something to explore as a future rule/behavior for flippies that have been in bridge state (movingMode 4) for extended periods of time.
 
 ## 3 digit `movingMode` case numbers and control diagram
 
