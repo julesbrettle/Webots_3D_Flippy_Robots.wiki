@@ -40,7 +40,7 @@ The primary time it might be useful for a flippy to definitively know if it is t
 
 In the image above, pink represents touch sensors that, when triggered, indicate to the flippy that it is being walked on. Yellow represents touch sensors that will indicate to the robot when it is time to switch the sphere it's pivoting around.
 
-We can assume that there are very few circumstances when two "pink sensors" or two "yellow sensors" will touch each other, thus, there is always a defined right-of-way in any flippy-flippy interaction. Because all flippies rotate at the same rate (the defined `VELOCITY`), two flippies in the _01 mode cannot touch each other while walking on the same plane and in the same direction. 
+We can assume that there are very few circumstances when two "pink sensors" or two "yellow sensors" will touch each other, thus, there is always a defined right-of-way in any flippy-flippy interaction. Because all flippies rotate at the same rate (the defined `velocity`), two flippies in the _01 mode cannot touch each other while walking on the same plane and in the same direction. 
 
 There are a few interesting edge situations to note:
 
