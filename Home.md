@@ -56,6 +56,8 @@ There are a few interesting edge situations to note:
     ![](https://github.com/julesbrettle/Webots_3D_Flippy_Robots/blob/main/images/touchSensorIssue3.png)
     This is another more geometric problem. The way to disassemble this bridge would be for the flippies to grab their respective floors with their green spheres instead, and for one to start walking first. How the flippies in this situation would determine that they should do that is not something currently solved, but perhaps something to explore as a future rule/behavior for flippies that have been in bridge state (movingMode 4) for extended periods of time.
 
+*(Note: another strange - and still unsolved - case is shown in [video 24](https://github.com/julesbrettle/Webots_3D_Flippy_Robots/blob/main/videos/flippy%20sim%20vid%20(24).mp4) where the "yellow sensor" is triggered by what the flippy is intentionally walking on, and the "pink sensor" is triggered by a weird collision with the ground.)*
+
 ## 3 digit `movingMode` case numbers and control diagram
 
 *Section created by J. Brettle (Summer 2021), modified by __*
