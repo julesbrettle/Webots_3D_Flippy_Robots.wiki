@@ -34,7 +34,27 @@ The primary time it might be useful for a flippy to definitively know if it is t
 
 ## Theory behind using 4 touch sensors
 
-TODO
+*Section created by J. Brettle (Summer 2021), modified by __*
+
+![](https://github.com/julesbrettle/Webots_3D_Flippy_Robots/blob/main/images/movingModesTouchSensors.png)
+
+In the image above, pink represents touch sensors that, when triggered, indicate to the flippy that it is being walked on. Yellow represents touch sensors that will indicate to the robot when it is time to switch the sphere it's pivoting around.
+
+We can assume that there are very few circumstances when two "pink sensors" or two "yellow sensors" will touch each other, thus, there is always a defined right-of-way in any flippy-flippy interaction. Because all flippies rotate at the same rate (the defined `VELOCITY`), two flippies in the _01 mode cannot touch each other while walking on the same plane and in the same direction. 
+
+There are a few interesting edge situations to note:
+
+1. Two "yellow sensors" touch when two flippies walk into each other from opposite directions
+    ![](https://github.com/julesbrettle/Webots_3D_Flippy_Robots/blob/main/images/touchSensorIssue2.png)
+    This will hopefully be fixed when grabbing/joints are made to be flippy-flippy instead of just fixing the spheres spacially (see ["The usage of exclusively "flippy-to-floor" fixed joints as opposed to including "flippy-to-flippy" fixed joints" section](https://github.com/julesbrettle/Webots_3D_Flippy_Robots/wiki#the-usage-of-exclusively-flippy-to-floor-fixed-joints-as-opposed-to-including-flippy-to-flippy-fixed-joints)). When this is properly implemented, the flippies should just slowly slide to the floor as the blue sphere motor (m2) turns.
+
+2. A flippy's "pink sensor" is triggered by a platform at an angle that is too acute.
+    ![](https://github.com/julesbrettle/Webots_3D_Flippy_Robots/blob/main/images/touchSensorIssue1.png)
+    This is more of a geometric problem that needs to be solved by properly positioning the flippy so that it could complete the step. If the flippy can't flip the full 90 degrees required for the "pink sensor" to become a "yellow sensor" then it wouldn't be able to start the next flip anyway.
+
+3. A flippy's "pink sensor" is triggered by another flippy's "pink sensor" because they are on different angled surfaces.
+    ![](https://github.com/julesbrettle/Webots_3D_Flippy_Robots/blob/main/images/touchSensorIssue3.png)
+    This is another more geometric and "double grab" senerio. The way to dissassemble this bridge would be for the flippies to grab their respective floors with their green spheres intead, and for one to start walking first. How the flippies in this situation would determine that they should do that is not something currently solved, but perhaps something to explore as a future rule/behavior for flippies that have been in bridge state (`movingMode` 4) for extended periods of time.
 
 ## 3 digit `movingMode` case numbers and control diagram
 
